@@ -2,12 +2,13 @@
   "name": "multicursor-jump",
   "displayName": "Multi-Cursor Jump to String",
   "description": "Jump each cursor to the next occurrence of a string",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "palsch",
   "repository": {
-    "url": "https://github.com/pal03377/vs-code-extension-multicursor-jump-to-word",
+    "url": "https://github.com/pal03377/vscode-extension-multicursor-jump",
     "type": "git"
   },
+  "icon": "vscode-extension-multicursor-jump.png",
   "engines": {
     "vscode": "^1.60.0"
   },

@@ -19,6 +19,8 @@ This VS Code extension allows you to jump each cursor in a multi-cursor selectio
 
 ## Installation
 
+Simplest: Download from the store at https://marketplace.visualstudio.com/items?itemName=palsch.multicursor-jump
+
 Install from the `.vsix` file using:
 ```
 code --install-extension multicursor-jump-0.0.1.vsix
