@@ -1,0 +1,41 @@
+{
+  "name": "multicursor-jump",
+  "displayName": "Multi-Cursor Jump to String",
+  "description": "Jump each cursor to the next occurrence of a string",
+  "version": "0.0.1",
+  "publisher": "palsch",
+  "repository": {
+    "url": "https://github.com/pal03377/vs-code-extension-multicursor-jump-to-word",
+    "type": "git"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "multicursor-jump.jumpToString",
+        "title": "Multi-Cursor: Jump to Next String Occurrence"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "bundle": "vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.60.0",
+    "@types/node": "16.x",
+    "typescript": "^5.3.3",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4",
+    "ts-loader": "^9.5.1",
+    "@vscode/vsce": "^2.22.0"
+  }
+}
